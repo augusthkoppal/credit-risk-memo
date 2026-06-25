@@ -1,0 +1,22 @@
+{
+  "borrower_name": "Meridian Precision Components, Inc.",
+  "provider_used": "mock",
+  "model_used": "mock-deterministic-v1",
+  "ratios": {
+    "period": "FY2023",
+    "gross_margin": 0.3716494845360825,
+    "operating_margin": 0.18195876288659793,
+    "net_margin": 0.1056701030927835,
+    "current_ratio": 2.3548387096774195,
+    "quick_ratio": 1.8387096774193548,
+    "debt_to_equity": 0.5061728395061729,
+    "debt_to_ebitda": 1.161473087818697,
+    "interest_coverage": 9.67123287671233,
+    "dscr": 2.7905138339920947,
+    "free_cash_flow": 1730000,
+    "revenue_cagr": 0.16884437933310492
+  },
+  "memo_markdown": "## Credit Risk Memo \u2014 Meridian Precision Components, Inc.\n\n### 1. Executive Summary\nThis memo evaluates a financing request from Meridian Precision Components, Inc.. Based on the computed\nfinancial profile, the overall risk signal is **LOW**. The debt service\ncoverage ratio stands at 2.79x. See detailed analysis below.\n\n### 2. Financial Analysis\nKey ratios for the latest reporting period:\n- Gross margin: 37.2%\n- Operating margin: 18.2%\n- Current ratio: 2.35\n- Debt/EBITDA: 1.16x\n- Interest coverage: 9.67x\n\n### 3. Risk Flags\n- None identified.\n\n### 4. Recommendation\n**Approve with standard covenants.** This is a deterministic mock recommendation generated without an LLM\nfor testing purposes. Replace the provider with 'anthropic' or 'openai' for a\nsubstantive narrative.\n\nRECOMMENDATION_SIGNAL: LOW\n",
+  "flagged_risks": [],
+  "recommendation": "LOW"
+}

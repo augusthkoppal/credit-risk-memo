@@ -1,0 +1,13 @@
+# Core package has NO required runtime dependencies — it runs offline with the
+# mock provider using only the Python standard library.
+#
+# Install provider SDKs only for the path(s) you intend to use:
+#
+#   pip install anthropic       # for --provider anthropic
+#   pip install openai          # for --provider openai
+#
+# For development / running the test suite:
+#   pip install pytest pytest-cov
+#
+# Or install everything via the package extras:
+#   pip install -e ".[all,dev]"

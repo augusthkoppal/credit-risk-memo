@@ -1,0 +1,26 @@
+{
+  "borrower_name": "Cascade SaaS Logistics, Inc.",
+  "provider_used": "mock",
+  "model_used": "mock-deterministic-v1",
+  "ratios": {
+    "period": "FY2023",
+    "gross_margin": 0.8202020202020202,
+    "operating_margin": -0.09898989898989899,
+    "net_margin": -0.1202020202020202,
+    "current_ratio": 2.0,
+    "quick_ratio": 2.0,
+    "debt_to_equity": 0.3380281690140845,
+    "debt_to_ebitda": -1.2244897959183674,
+    "interest_coverage": -8.909090909090908,
+    "dscr": -1.4848484848484849,
+    "free_cash_flow": -2000000,
+    "revenue_cagr": 0.5539093108484368
+  },
+  "memo_markdown": "## Credit Risk Memo \u2014 Cascade SaaS Logistics, Inc.\n\n### 1. Executive Summary\nThis memo evaluates a financing request from Cascade SaaS Logistics, Inc.. Based on the computed\nfinancial profile, the overall risk signal is **ELEVATED**. The debt service\ncoverage ratio stands at -1.48x. See detailed analysis below.\n\n### 2. Financial Analysis\nKey ratios for the latest reporting period:\n- Gross margin: 82.0%\n- Operating margin: -9.9%\n- Current ratio: 2.00\n- Debt/EBITDA: -1.22x\n- Interest coverage: -8.91x\n\n### 3. Risk Flags\n- DSCR of -1.48x is below the 1.25x policy minimum \u2014 cash flow may not comfortably cover debt service.\n- Interest coverage of -8.91x is thin (below 2.00x).\n- Negative free cash flow ($-2,000,000) in the latest period \u2014 operations are not self-funding after capex.\n\n### 4. Recommendation\n**Decline / restructure.** This is a deterministic mock recommendation generated without an LLM\nfor testing purposes. Replace the provider with 'anthropic' or 'openai' for a\nsubstantive narrative.\n\nRECOMMENDATION_SIGNAL: ELEVATED\n",
+  "flagged_risks": [
+    "DSCR of -1.48x is below the 1.25x policy minimum \u2014 cash flow may not comfortably cover debt service.",
+    "Interest coverage of -8.91x is thin (below 2.00x).",
+    "Negative free cash flow ($-2,000,000) in the latest period \u2014 operations are not self-funding after capex."
+  ],
+  "recommendation": "ELEVATED"
+}

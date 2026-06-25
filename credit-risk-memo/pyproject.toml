@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "credit-risk-memo"
+version = "0.1.0"
+description = "LLM-powered commercial credit risk memo generator (Anthropic/OpenAI switchable)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Augusth Koppal" }]
+keywords = ["llm", "genai", "credit-risk", "financial-services", "rag", "anthropic", "openai"]
+
+dependencies = []
+
+[project.optional-dependencies]
+anthropic = ["anthropic>=0.39.0"]
+openai = ["openai>=1.40.0"]
+all = ["anthropic>=0.39.0", "openai>=1.40.0"]
+dev = ["pytest>=7.0", "pytest-cov>=4.0"]
+
+[project.scripts]
+credit-memo = "credit_memo.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["credit_memo*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
